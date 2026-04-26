@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feliz 10 Meses!</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Decorações nas pontas da tela (Preparadas para Freepik) -->
+    <div class="decorations">
+        <!-- Esquerda: Corações (Vermelho Clássico) -->
+        <img src="https://cdn-icons-png.flaticon.com/512/210/210545.png" class="decor top-left decor-img clickable-decor" data-type="heart" alt="Coração">
+        <img src="https://cdn-icons-png.flaticon.com/512/210/210545.png" class="decor bottom-left decor-img clickable-decor" data-type="heart" alt="Coração">
+        
+        <!-- Direita: Flores (Sakura Rosa) -->
+        <img src="https://cdn-icons-png.flaticon.com/512/2926/2926754.png" class="decor top-right decor-img clickable-decor" data-type="flower" alt="Flor">
+        <img src="https://cdn-icons-png.flaticon.com/512/2926/2926754.png" class="decor bottom-right decor-img clickable-decor" data-type="flower" alt="Flor">
+    </div>
+
+    <div class="room-container">
+        <!-- Cenário de Fundo: Janela Enriquecida -->
+        <div class="window-frame">
+            <div class="window-glass">
+                <div class="sky"></div>
+                <div class="sun"></div>
+                <div class="cloud cloud-1"></div>
+                <div class="cloud cloud-2"></div>
+                <div class="hill hill-back"></div>
+                <div class="hill hill-front"></div>
+                <div class="tree tree-1"><div class="trunk"></div><div class="leaves"></div></div>
+                <div class="tree tree-2"><div class="trunk"></div><div class="leaves"></div></div>
+                <div class="tree tree-3"><div class="trunk"></div><div class="leaves"></div></div>
+                <div class="bush bush-left"></div>
+                <div class="bush bush-right"></div>
+            </div>
+            <!-- Divisórias da Janela -->
+            <div class="window-pane-v"></div>
+            <div class="window-pane-h"></div>
+        </div>
+
+        <!-- Chão do Quarto -->
+        <div class="floor"></div>
+
+        <!-- Itens sobre a mesa -->
+        <div class="items-on-shelf">
+            <!-- Jarro com Tulipa -->
+            <div class="vase-container">
+                <div class="tulip">
+                    <div class="tulip-flower">
+                        <div class="petal petal-left"></div>
+                        <div class="petal petal-center"></div>
+                        <div class="petal petal-right"></div>
+                    </div>
+                    <div class="tulip-leaf left"></div>
+                    <div class="tulip-leaf right"></div>
+                    <div class="tulip-stem"></div>
+                </div>
+                <div class="vase">
+                    <div class="vase-neck"></div>
+                    <div class="vase-body"></div>
+                </div>
+            </div>
+
+            <!-- Porta-Retrato Realista com Pézinho -->
+            <div class="image-frame" id="frameElement">
+                <div class="frame-stand"></div> <!-- Pé de apoio atrás -->
+                <div class="frame-back"></div> <!-- Fundo da moldura -->
+                <div class="photo-wrapper" id="photoWrapper">
+                    <img src="WhatsApp Image 2026-04-24 at 14.39.50.jpeg" class="characters-img" id="framePhoto" alt="Casal apaixonado">
+                </div>
+                <div class="frame-front"></div> <!-- Borda de madeira na frente -->
+            </div>
+            
+            <!-- Envelope -->
+            <div class="envelope-wrapper" id="envelopeWrapper">
+                <div class="envelope">
+                    <div class="envelope-back"></div>
+                    <div class="letter">
+                        <div class="letter-content">
+                            <h1>Feliz 10 Meses!</h1>
+                            <p>Meu amor, escrevo esta carta para celebrar nosso tempo juntos. Cada momento ao seu lado tem sido mágico e inesquecível.</p>
+                            <p>Este espaço agora suporta um texto bem longo! Você pode escrever parágrafos e mais parágrafos sobre todos os momentos especiais, as piadas internas, os sonhos para o futuro e tudo que torna vocês dois únicos.</p>
+                            <p>Mesmo que o texto seja gigante, a carta permite rolar o conteúdo (scroll) para que você possa expressar todos os seus sentimentos sem se preocupar com o espaço.</p>
+                            <p>Continue escrevendo tudo o que seu coração desejar. O design vai se adaptar perfeitamente e as flores nas pontas dão o toque final de carinho.</p>
+                            <p class="signature">Com todo meu amor,<br>[Seu Nome]</p>
+                        </div>
+                    </div>
+                    <div class="envelope-flap"></div>
+                    <div class="envelope-front"></div>
+                    <div class="ribbon">
+                        <div class="ribbon-bow left"></div>
+                        <div class="ribbon-bow right"></div>
+                        <div class="ribbon-center"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- A Mesa Vetorial -->
+        <div class="vector-table">
+            <div class="table-top"></div>
+            <div class="table-lip"></div>
+            <div class="table-legs">
+                <div class="leg left-leg"></div>
+                <div class="leg right-leg"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Overlay de Tela Cheia para a Foto -->
+    <div class="fullscreen-overlay" id="fullscreenOverlay">
+        <div class="close-btn" id="closeFullscreen">&times;</div>
+        <div class="flip-container" id="flipContainer">
+            <div class="flipper">
+                <!-- Frente da foto -->
+                <div class="front">
+                    <img src="WhatsApp Image 2026-04-24 at 14.39.50.jpeg" alt="Casal">
+                    <div class="flip-hint">Clique para virar ⤵</div>
+                </div>
+                <!-- Verso da foto -->
+                <div class="back">
+                    <div class="back-content">
+                        <h2>Nossa História</h2>
+                        <hr>
+                        <p>24 de Abril de 2026</p>
+                        <p>Cada dia ao seu lado é um presente que guardo no peito. 10 meses de puro amor, risadas e cumplicidade.</p>
+                        <p>❤️</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- O Botão Super Escondido -->
+    <div id="superSecretBtn" class="super-secret-btn"></div>
+
+    <!-- A Tela Revelada -->
+    <div id="secretRevealScreen" class="secret-reveal-screen">
+        <h1 class="secret-date">22/06/2026</h1>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>

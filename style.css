@@ -1,0 +1,117 @@
+:root {
+    --gold: #d4af37;
+    --wine: #6b1c23;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #050505;
+    overflow: hidden;
+    width: 100vw;
+    height: 100vh;
+    font-family: 'Georgia', serif;
+}
+
+#webgl-container {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 1;
+}
+
+/* Overlay de Dica Inicial */
+.hint-overlay {
+    position: fixed;
+    bottom: 40px;
+    width: 100%;
+    text-align: center;
+    color: rgba(212, 175, 55, 0.6);
+    z-index: 10;
+    pointer-events: none;
+    font-style: italic;
+    animation: fadeInOut 3s infinite;
+}
+
+@keyframes fadeInOut {
+    0%, 100% { opacity: 0.3; }
+    50% { opacity: 0.8; }
+}
+
+/* Container do Cenário (Revelado após o mergulho) */
+.scenario-container {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: #000;
+    display: none; /* JS mudará para flex */
+    justify-content: center;
+    align-items: center;
+    z-index: 100;
+    opacity: 0;
+    transition: opacity 2.5s ease;
+}
+
+.scenario-container.active {
+    display: flex;
+    opacity: 1;
+}
+
+.scenario-content {
+    text-align: center;
+    color: var(--gold);
+    max-width: 600px;
+    padding: 20px;
+}
+
+.reveal-text {
+    opacity: 0;
+    transform: translateY(30px);
+}
+
+.scenario-container.active .reveal-text {
+    animation: slideUpFade 1.5s forwards ease-out;
+}
+
+.scenario-container.active .reveal-text:nth-child(2) {
+    animation-delay: 0.5s;
+}
+
+@keyframes slideUpFade {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.reset-btn {
+    margin-top: 40px;
+    padding: 12px 30px;
+    background: transparent;
+    border: 1px solid var(--gold);
+    color: var(--gold);
+    cursor: pointer;
+    font-family: inherit;
+    font-size: 1rem;
+    transition: all 0.4s ease;
+    opacity: 0;
+}
+
+.scenario-container.active .reset-btn {
+    opacity: 1;
+    transition-delay: 1.5s;
+}
+
+.reset-btn:hover {
+    background: var(--gold);
+    color: #000;
+    box-shadow: 0 0 20px rgba(212, 175, 55, 0.4);
+}
